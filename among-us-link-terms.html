@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Terms of Service</title><meta name="description" content="Terms of Service for Among Us Link.">
+<title>Terms of Service – Among Us Link</title><meta name="description" content="Terms of Service for Among Us Link, a Discord bot that logs who accesses a lobby code so moderators can spot unknown people and hackers.">
 <style>
 :root{color-scheme:dark;--bg:#0b0f14;--panel:#121923;--text:#e6edf3;--muted:#9aa8b7;--line:#273342;--accent:#8ab4ff}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172337 0,#0b0f14 55%);color:var(--text);font:16px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
@@ -9,19 +9,80 @@ main{max-width:850px;margin:48px auto;padding:0 22px 60px}header{border-bottom:1
 h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin:.45rem 0}h2{font-size:1.25rem;margin-top:2rem}
 p,li{color:#d5dde6}small,.muted{color:var(--muted)}a{color:var(--accent)}.card{background:rgba(18,25,35,.88);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
 nav a{display:inline-block;margin:0 16px 8px 0}footer{border-top:1px solid var(--line);margin-top:42px;padding-top:18px;color:var(--muted);font-size:.9rem}
+ul{padding-left:1.3rem}li{margin:.35rem 0}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 </style></head><body><main>
-<header><div class="brand">Instinct · Discord Bots</div><h1>Terms of Service</h1><p class="muted">Among Us Link · Effective date: 17 October 2026</p>
-<nav><a href="index.html">Policy home</a></nav></header>
+<header><div class="brand">Instinct · Discord Bots</div><h1>Terms of Service</h1><p class="muted">Among Us Link · Application ID 1551767023812485181 · Effective date: 2 December 2026</p>
+<nav><a href="index.html">Policy home</a><a href="among-us-link-privacy.html">Privacy Policy</a></nav></header>
 
-<div class="card"><strong>Summary:</strong> Among Us Link helps Discord communities organize and share Among Us lobbies. Use it responsibly and follow Discord's rules.</div>
-<h2>1. Acceptance</h2><p>By inviting, accessing, or using Among Us Link, you agree to these Terms of Service. If you do not agree, stop using the bot or ask a server administrator to remove it.</p>
-<h2>2. Service and features</h2><p>Among Us Link provides Among Us-related lobby and community utilities. Depending on the server's configuration and the version in use, features may include sharing or organizing lobby codes, hosting or listing lobbies, and related community functions. Features may change, be limited, or be discontinued.</p>
-<h2>3. User and server responsibilities</h2><ul><li>Use the bot lawfully and in accordance with Discord's Terms of Service and Community Guidelines.</li><li>Do not use the bot to spam, harass, impersonate others, distribute unlawful content, exploit bugs, or disrupt the service.</li><li>Do not submit content or lobby details that you are not authorized to share.</li><li>Server administrators are responsible for their server's channels, permissions, moderation, and rules for hosting or sharing lobbies.</li><li>Lobby codes and user-submitted information are not guaranteed to be accurate, available, safe, or valid. Check details before joining a game.</li></ul>
-<h2>4. Availability and accuracy</h2><p>Among Us Link is provided on an “as available” basis. The bot may experience downtime, errors, data loss, or feature changes. Lobby codes can expire, become full, or stop working without notice. The bot owner does not guarantee that a lobby will be available or that a match will start successfully. Do not rely on the bot as the sole source of important information.</p>
-<h2>5. Third-party services</h2><p>Among Us Link operates through Discord and is intended to support community use related to Among Us. It is not operated by or affiliated with Discord, Innersloth, or Among Us unless explicitly stated. Your use of those third-party services is also governed by their respective terms and policies.</p>
-<h2>6. Disclaimer and limitation</h2><p>To the extent permitted by applicable law, the bot is provided without warranties of uninterrupted operation or fitness for a particular purpose. The bot owner is not responsible for indirect or consequential losses arising from use of the service. Nothing in these Terms excludes liability that cannot legally be excluded.</p>
-<h2>7. Changes and termination</h2><p>The bot owner may update, suspend, or discontinue features or access to Among Us Link. These Terms may be updated by publishing a revised version on this page. Continued use after an update means you accept the revised Terms.</p>
-<h2>8. Contact</h2><p>For questions about these Terms, contact the bot owner through the official support/contact route provided with Among Us Link.</p>
+<div class="card"><strong>In short:</strong> Among Us Link keeps a log of which accounts access a lobby code, so server moderators can identify unknown people and hackers who disrupt lobbies. By using it you agree that your access is logged and visible to that server’s moderators. Server administrators are responsible for how they use the logs and watchlist. The bot is free and provided as-is, so do not treat it as a guaranteed security tool.</div>
 
-<footer>These pages describe the policies for Among Us Link. For questions or requests concerning these policies, contact the bot owner through the official support/contact route provided by the bot owner.</footer>
+<h2 id="using">1. Using the bot</h2>
+<p>By adding Among Us Link (“we”, “us”, the “bot”) to a server, using its commands or buttons, or otherwise interacting with it, you agree to these Terms and to our <a href="among-us-link-privacy.html">Privacy Policy</a>. If you do not agree, do not use the bot, and ask a server administrator to remove it if it is in your server.</p>
+<p>You must be old enough to use Discord (at least 13, or higher where your country requires) and you must follow Discord’s Terms of Service and Community Guidelines. If you accept these Terms for a server or community, you confirm you have the authority to do so.</p>
+
+<h2 id="does">2. What the bot does</h2>
+<p>Among Us Link lets hosts post Among Us lobbies with a hidden code, lets members press <em>Get Code</em> and <em>Queue</em>, gives hosts a control panel, and gives server moderators tools to see who accessed a lobby: access logs, <code>/info</code>, <code>/compare</code>, <code>/reset</code> and an optional watchlist. The bot is currently free. We may change, limit or stop any feature at any time.</p>
+
+<h2 id="logging">3. Access logging: what you agree to</h2>
+<ul>
+<li>When you press <em>Get Code</em>, the bot records your Discord user ID, the server, the lobby and the time, and may post this to the server’s private moderator log channel. This is how moderators identify unknown people and hackers who disrupt lobbies.</li>
+<li>When you press <em>Queue</em>, your user ID is stored until the host opens or removes the lobby, and the bot may send you a direct message when it opens.</li>
+<li>If moderators add your account to the watchlist, your user ID is stored and they are alerted when your account accesses a code.</li>
+<li>If you do not want your access recorded, do not press <em>Get Code</em> or <em>Queue</em>.</li>
+</ul>
+<p>A record shows only that an account pressed a button. It does not prove who was using the account or what they intended. The <a href="among-us-link-privacy.html">Privacy Policy</a> explains what is stored and how to ask for deletion.</p>
+
+<h2 id="admins">4. Server administrators</h2>
+<p>If you add the bot to a server or hold the permissions to manage it, you are responsible for how it is used there. You agree to:</p>
+<ul>
+<li>use the bot, its logs and the watchlist lawfully, including telling your members that code access is logged and having a lawful basis for it where the law requires;</li>
+<li>keep the log channel visible only to trusted moderators;</li>
+<li>add accounts to the watchlist only in good faith for genuine moderation or safety reasons, and never to harass, discriminate against, retaliate against or publicly shame anyone;</li>
+<li>check records yourself before acting on them, and handle members’ questions, corrections and removal requests about log or watchlist entries; and</li>
+<li>not rely on the bot as your only security measure.</li>
+</ul>
+<p>Administrators decide how the bot is used in their community. We provide the tools and store the records on the server’s behalf, and we do not review or verify watchlist entries or moderator decisions.</p>
+
+<h2 id="use">5. Acceptable use</h2>
+<p>You agree not to:</p>
+<ul>
+<li>break Discord’s Terms, Community Guidelines or Developer Policy, or any law;</li>
+<li>post fake, misleading or malicious lobby codes or notes, or use lobbies to scam, phish, advertise, harass, dox or spread hateful, sexual or unlawful content;</li>
+<li>impersonate another person, host or server;</li>
+<li>try to avoid or tamper with logging, permissions or the watchlist, including by using alternate accounts to evade a server’s decisions;</li>
+<li>use automation, self-bots or scripts to press buttons, run commands or flood the bot;</li>
+<li>exploit bugs, probe for vulnerabilities, or try to gain unauthorised access to the bot, its data or its hosting; or</li>
+<li>collect or misuse other people’s information obtained through the bot.</li>
+</ul>
+
+<h2 id="content">6. Your content</h2>
+<p>You keep ownership of what you submit, such as lobby codes and notes. You give us a limited, non-exclusive, worldwide, royalty-free licence to store, process and display it only as needed to run the bot. You are responsible for your content. Do not submit sensitive personal information or other people’s private information.</p>
+
+<h2 id="guarantees">7. No guarantees</h2>
+<p><strong>Moderation tools.</strong> The bot is a convenience for moderators, not a security product. It may miss people, accounts can be shared, duplicated or compromised, and a log entry is not proof of misconduct. We do not guarantee that records are complete or accurate, or that any bad actor will be detected or stopped. We are not responsible for decisions that moderators or hosts make based on the bot’s data, and moderators should verify information before acting.</p>
+<p><strong>Availability.</strong> The bot may be offline, change, or contain errors. Records, settings, lobbies and queues may be lost or reset, and we do not promise backups. Lobby codes can expire or stop working.</p>
+<p><strong>No warranty.</strong> To the maximum extent permitted by law, the bot is provided “as is” and “as available”, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, accuracy and non-infringement. Nothing in these Terms removes rights that cannot legally be excluded, for example under consumer protection law.</p>
+
+<h2 id="third">8. Third parties and trademarks</h2>
+<p>The bot works through Discord, and your use of Discord is governed by Discord’s own terms. Outages or changes at Discord may affect the bot. The bot is not affiliated with or endorsed by Discord Inc. or Innersloth LLC. Among Us is a trademark of Innersloth LLC and Discord is a trademark of Discord Inc.; all trademarks belong to their owners.</p>
+
+<h2 id="ending">9. Suspension and ending use</h2>
+<p>We may refuse service, block a user or server, remove the bot from a server, or stop the bot at any time, with or without notice, including for breach of these Terms, abuse, legal risk or a Discord policy requirement. You can stop using the bot at any time, and server administrators can remove it from their server. You can ask for your data to be deleted as described in the Privacy Policy. Sections 3, 6, 7, 10 and 11 continue after use ends.</p>
+
+<h2 id="liability">10. Liability</h2>
+<p>To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, consequential, exemplary or punitive damages, or for loss of data, profits, goodwill, community members, or access to any account or server, arising from or related to the bot. Because the bot is free, our total liability for all claims related to the bot is limited to the greater of what you paid us for it in the previous 12 months (currently zero) and USD 10. Nothing in these Terms limits liability for fraud, for death or personal injury caused by negligence, or for anything else that cannot be limited by law.</p>
+<p>If you are a server administrator, host or moderator, you agree, to the extent permitted by law, to defend and hold harmless Among Us Link and its operators from third-party claims, losses and reasonable expenses (including legal fees) arising from your content, your use of the bot in breach of these Terms or the law, or your moderation decisions and watchlist entries.</p>
+
+<h2 id="legal">11. Legal terms</h2>
+<p>These Terms are governed by the laws of the place where Among Us Link is operated, without regard to conflict-of-law rules. Before bringing any claim, contact us (section 13) and give us 30 days to try to resolve it informally. Any claim not resolved informally is subject to the courts of that place, except where mandatory consumer law lets you bring a claim in your own country.</p>
+<p>These Terms and the Privacy Policy are the whole agreement between you and us about the bot. If any part is found unenforceable, the rest stays in effect. Our not enforcing a right is not a waiver of it. We may transfer these Terms to a successor operator of the bot; you may not transfer yours without our consent. These Terms create no rights for anyone else. The English version controls if it conflicts with a translation.</p>
+
+<h2 id="changes">12. Changes</h2>
+<p>We may update these Terms by publishing a new version here with a new effective date. If a change is material, we will make a reasonable effort to let you know, for example with a notice from the bot. Using the bot after a change takes effect means you accept the new Terms. If you do not accept them, stop using the bot.</p>
+
+<h2 id="contact">13. Contact</h2>
+<p>For questions about these Terms, or to report a problem or abuse, send a direct message to the <strong>Among Us Link</strong> bot on Discord. Please include your Discord user ID and, if relevant, the server ID. We review reports and take appropriate action. Messages you send this way are handled as described in the <a href="among-us-link-privacy.html">Privacy Policy</a>. If you cannot message the bot (for example, because you no longer share a server with it), ask a moderator of a server that uses it to pass your message on to us.</p>
+
+<footer>These Terms apply to Among Us Link. Questions or reports: send a direct message to the Among Us Link bot on Discord.</footer>
 </main></body></html>
