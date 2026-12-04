@@ -32,22 +32,22 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 <tr><td>Server settings</td><td>Server ID, and the channels and roles administrators choose to use with the bot.</td><td>So the bot works the way each server set it up.</td><td>When an administrator changes it or asks us to delete it.</td></tr>
 <tr><td>Queue entries</td><td>User ID, server, lobby and the time a member pressed <em>Queue</em>.</td><td>To notify queued members when the host opens the lobby.</td><td>When the host presses <em>Open</em> or the lobby is removed.</td></tr>
 <tr><td>Watchlist</td><td>User IDs that server moderators add, with the time added, and the alert role the server chose.</td><td>To alert moderators when a watched account accesses a code.</td><td>Moderators can remove entries at any time; otherwise section 7.</td></tr>
-<tr><td>Support messages</td><td>If you contact us by direct message: your message, your user ID and the time.</td><td>To answer your question, request or report.</td><td>Deleted once we have finished handling it.</td></tr>
-<tr><td>Error logs</td><td>Technical logs from the bot’s host, which may include server, channel, user or message IDs.</td><td>To fix bugs and keep the bot running.</td><td>When the host’s logs rotate.</td></tr>
+<tr><td>Support messages</td><td>If you contact us with <code>/contact</code> or by direct message: your message and any attachment links, your user ID, name and avatar, the time, and (for <code>/contact</code>) the server’s name and ID. This is forwarded to us privately in Discord and is not saved in the bot’s database.</td><td>To answer your question, request or report.</td><td>We delete it once we have finished handling it.</td></tr>
+<tr><td>Error logs</td><td>Technical logs from the bot’s host, which may include server, channel, user or message IDs and, for contact messages, the sender’s name, ID and server (but not the message text).</td><td>To fix bugs and keep the bot running.</td><td>When the host’s logs rotate.</td></tr>
 </tbody></table></div>
 <p><strong>What we do not store:</strong></p>
 <ul>
-<li><strong>Your messages.</strong> The bot does not read chat in servers. The only messages it reads are direct messages you choose to send it to contact us (section 12). It also learns a message’s ID when a lobby post is deleted, to keep its records in sync.</li>
+<li><strong>Your messages.</strong> The bot does not read chat in servers. The only messages it reads are direct messages you choose to send it, and what you type into the <code>/contact</code> form, to contact us (section 12). It also learns a message’s ID when a lobby post is deleted, to keep its records in sync.</li>
 <li><strong>Usernames, nicknames or avatars.</strong> Names are looked up live from Discord to show moderators who an ID belongs to. They are not saved.</li>
 <li><strong>Anything else personal,</strong> such as your presence or activity, email address, phone number, IP address, location or payment details.</li>
 </ul>
 
 <h2 id="use">3. How we use it</h2>
-<p>We use these records only to run the bot: to post lobbies, to give moderators the access logs and watchlist they turned on, to prevent abuse, and to fix problems. Where the law requires a legal basis, we rely on our legitimate interest in keeping lobbies and communities safe from disruption, and on providing the features you ask for.</p>
+<p>We use these records only to run the bot: to post lobbies, to give moderators the access logs and watchlist they turned on, to prevent abuse, and to fix problems. For example, <code>/compare</code> lets a moderator pick 2 to 5 lobbies from their own server and see which accounts accessed all of them; it runs only when a moderator uses it and takes no automatic action. Where the law requires a legal basis, we rely on our legitimate interest in keeping lobbies and communities safe from disruption, and on providing the features you ask for.</p>
 <p>We never sell, rent or share your data; use it for advertising, marketing profiles or AI training; or make automated decisions about you. The bot never bans, kicks, mutes or otherwise punishes anyone. Logs and alerts are shown to human moderators, who decide what, if anything, to do.</p>
 
 <h2 id="discord">4. What appears in Discord</h2>
-<p>Some information is shown in Discord messages rather than stored by us. This includes lobby posts (with the host’s mention, name and avatar), entries in the server’s private log channel (who accessed or removed a lobby, and when), and host panel messages. Discord keeps these under the server’s settings, and moderators can delete them. Replies that only you can see are visible only to you.</p>
+<p>Some information is shown in Discord messages rather than stored by us. This includes lobby posts (with the host’s mention, name and avatar), entries in the server’s private log channel (who accessed or removed a lobby, and when), and host panel messages. Discord keeps these under the server’s settings, and moderators can delete them. Messages you send us through <code>/contact</code> or by direct message are forwarded to us privately in Discord, and our replies reach you as a direct message from the bot. Replies that only you can see are visible only to you.</p>
 
 <h2 id="intent">5. Why the bot uses the Server Members intent</h2>
 <p>The bot uses Discord’s Server Members intent to look up server members in memory. It does this to show moderators the names behind IDs in <code>/info</code>, <code>/compare</code> and the watchlist; to find a member when a moderator types a name for the watchlist; to check a host’s or moderator’s permissions when the host panel is used in a direct message; and to message queued members. It does not use member join, leave or update events, does not save the member list, and does not use the Presence or Message Content intents.</p>
@@ -66,7 +66,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 
 <h2 id="rights">8. Your rights</h2>
 <p>Depending on where you live (for example under the EU or UK GDPR, California’s CCPA/CPRA, or India’s Digital Personal Data Protection Act, 2023), you may have the right to access your data, correct it, delete it, object to or restrict its use, receive a copy of it, and complain to your local regulator. We do not sell or share personal information for advertising.</p>
-<p>To make a request, message the bot (section 12) with your Discord user ID and, if relevant, the server ID. We may ask you to confirm you control the account. We reply within 30 days, free of charge, and will explain if we cannot act on a request.</p>
+<p>To make a request, contact us (section 12) and say which server it relates to, if relevant. We identify you by the Discord account you contact us from, and may ask you to confirm you control it. We reply within 30 days, free of charge, and will explain if we cannot act on a request.</p>
 <p>For watchlist or moderation questions, contact that server’s moderators first, because they decide who is listed. We can delete a record on request where the law requires it. You can also choose not to press <em>Get Code</em> or <em>Queue</em>, in which case no new record about you is created.</p>
 
 <h2 id="children">9. Children</h2>
@@ -81,7 +81,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 <p>We may update this policy by publishing a new version here with a new effective date. If a change materially affects how your data is used, we will make a reasonable effort to let you know before it takes effect, for example with a notice from the bot.</p>
 
 <h2 id="contact">12. Contact</h2>
-<p>For privacy questions, data requests, reports of abuse, or complaints (including grievances under Indian law), send a direct message to the <strong>Among Us Link</strong> bot on Discord. Please include your Discord user ID and, if relevant, the server ID, and do not include sensitive personal information. Messages sent this way are kept only while we handle your request, then deleted. If you cannot message the bot (for example, because you no longer share a server with it), ask a moderator of a server that uses it to pass your message on to us.</p>
+<p>For privacy questions, data requests, reports of abuse, or complaints (including grievances under Indian law), use the <code>/contact</code> command in any server that has the <strong>Among Us Link</strong> bot, or send the bot a direct message on Discord. Please include the server ID if relevant, and do not include sensitive personal information. We reply by direct message from the bot. Messages sent this way are kept only while we handle your request, then deleted. If you cannot do either (for example, because you no longer share a server with the bot), ask a moderator of a server that uses it to pass your message on to us.</p>
 
-<footer>This policy applies to Among Us Link. Questions or requests: send a direct message to the Among Us Link bot on Discord.</footer>
+<footer>This policy applies to Among Us Link. Questions or requests: use /contact or send the Among Us Link bot a direct message on Discord.</footer>
 </main></body></html>
